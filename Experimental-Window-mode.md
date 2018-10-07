@@ -12,5 +12,5 @@ Neutralinojs apps usually will be executed on browser. But electronjs creates a 
 
 This config renders njs app in a native window using system browser controls. And njs app content will be rendered using gtk-webkit2 on Linux and MSHTML (IE10/11) on Windows.
 
-Give a try : https://github.com/neutralinojs/neutralinojs/blob/master/dist/dist.zip
-We have used this header file : https://github.com/zserge/webview
+- Give a try : https://github.com/neutralinojs/neutralinojs/blob/master/dist/dist.zip
+- We have used this header file : https://github.com/zserge/webview
