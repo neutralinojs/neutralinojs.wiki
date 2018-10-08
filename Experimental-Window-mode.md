@@ -16,5 +16,6 @@ This config renders njs app in a native window using system browser controls. An
 
 ![](https://imgur.com/sR8ubSX.png)
 
+- Experimental release : https://github.com/neutralinojs/neutralinojs/releases/tag/v1.0.7-alpha
 - Give a try : https://github.com/neutralinojs/neutralinojs/blob/master/dist/dist.zip
 - We have used this header file : https://github.com/zserge/webview
